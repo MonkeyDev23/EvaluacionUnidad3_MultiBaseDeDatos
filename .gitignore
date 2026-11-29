@@ -1,0 +1,38 @@
+# Dependencias
+node_modules/
+.pnpm-store/
+
+# Compilación y artefactos generados
+dist/
+build/
+*.tsbuildinfo
+
+# Variables de entorno y credenciales locales
+.env
+.env.*
+!.env.example
+
+# Logs y cachés
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+.cache/
+
+# Archivos temporales y de sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+
+# Configuración local de editores / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Documentos de apoyo / borradores locales no necesarios en el repo
+Requisitos/
+*.pdf
+*.html
